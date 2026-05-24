@@ -1,0 +1,1 @@
+01 SECRET PIC X(32) VALUE 'cobol_jwt_default'.
